@@ -60,23 +60,84 @@ const chandan = {
 
 <img src="./assets/pixel-divider.svg" alt="Divider" width="100%" />
 
-<h2 align="center">🛠️ &nbsp;Tech Arsenal</h2>
+
+<!-- TECH ARSENAL -->
+<h2 align="center">🛠️ Tech Arsenal</h2>
 
 <div align="center">
 
-| 🌐 Frontend | ⚙️ Backend | 🗄️ Database | 🚀 Tools & Cloud |
-| :---: | :---: | :---: | :---: |
-| React • Next.js<br/>TypeScript • JavaScript<br/>Redux Toolkit • Zustand<br/>Tailwind • HTML5 • CSS3 | Node.js • Express<br/>NestJS • REST APIs<br/>Socket.IO • JWT Auth | MongoDB • PostgreSQL<br/>MySQL • Prisma ORM<br/>Supabase | Git • GitHub<br/>Vercel • Netlify<br/>Cloudinary • Razorpay<br/>Postman • NPM • PNPM |
+<table width="100%" border="0" cellspacing="12" cellpadding="15">
+<tr>
+<td width="25%" align="center" valign="top">
+
+<h3>🌐 Frontend</h3>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css&perline=4" width="100%" />
+
+<br/><br/>
+
+<strong>React • Next.js</strong><br/>
+TypeScript • JavaScript<br/>
+Redux Toolkit • Zustand<br/>
+Tailwind CSS • HTML5 • CSS3
+
+</td>
+
+<td width="25%" align="center" valign="top">
+
+<h3>⚙️ Backend</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,socketio&perline=4" width="100%" />
+
+<br/><br/>
+
+<strong>Node.js • Express.js</strong><br/>
+NestJS • REST APIs<br/>
+Socket.IO • JWT Authentication<br/>
+API Integration
+
+</td>
+
+<td width="25%" align="center" valign="top">
+
+<h3>🗄️ Database</h3>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma,supabase&perline=4" width="100%" />
+
+<br/><br/>
+
+<strong>MongoDB • PostgreSQL</strong><br/>
+MySQL • Prisma ORM<br/>
+Supabase<br/>
+Database Design
+
+</td>
+
+<td width="25%" align="center" valign="top">
+
+<h3>🚀 Tools & Cloud</h3>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,postman,npm,pnpm,cloudflare&perline=4" width="100%" />
+
+<br/><br/>
+
+<strong>Git • GitHub</strong><br/>
+Vercel • Netlify<br/>
+Cloudinary • Razorpay<br/>
+Postman • NPM • PNPM
+
+</td>
+</tr>
+</table>
+
+</div>
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css&perline=8" alt="Frontend" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,prisma,supabase&perline=8" alt="Backend and DB" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,postman,npm,pnpm&perline=8" alt="Tools" />
+<div align="center">
+
+<img src="https://img.shields.io/badge/STACK-MERN-58A6FF?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/FRAMEWORK-NEXT.JS-58A6FF?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/BACKEND-NODEJS-58A6FF?style=for-the-badge&labelColor=0D1117" />
 
 </div>
+<br/>
 
 <img src="./assets/pixel-divider.svg" alt="Divider" width="100%" />
 
@@ -95,24 +156,61 @@ const chandan = {
 
 <img src="./assets/pixel-divider.svg" alt="Divider" width="100%" />
 
-<h2 align="center">📊 &nbsp;GitHub Analytics</h2>
+
+<!-- GitHub Analytics -->
+<div align="center">
+
+<h2>📊 GitHub Analytics</h2>
+
+
+</div>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" align="center">
+
+<img
+  src="https://github-readme-stats.vercel.app/api?username=ChandanRx&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=79C0FF&ring_color=58A6FF"
+  width="100%"
+  alt="GitHub Stats"
+/>
+
+</td>
+<td width="50%" align="center">
+
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanRx&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6"
+  width="100%"
+  alt="Most Used Languages"
+/>
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=ChandanRx&show_icons=true&theme=tokyonight&bg_color=0D0D0D&title_color=FFD43B&text_color=F5F5F5&icon_color=FACC15&border_color=303030&border_radius=10" alt="Chandan's GitHub Stats" width="100%" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanRx&layout=compact&theme=tokyonight&bg_color=0D0D0D&title_color=FFD43B&text_color=F5F5F5&border_color=303030&border_radius=10" alt="Top Languages" width="100%" />
-      </td>
-    </tr>
-  </table>
 
-  <br/>
+<img
+  src="https://github-readme-streak-stats.herokuapp.com/?user=ChandanRx&theme=github-dark&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=79C0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E"
+  width="100%"
+  alt="GitHub Contribution Streak"
+/>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ChandanRx&theme=dark&background=0D0D0D&border=303030&stroke=303030&ring=FFD43B&fire=FFD43B&currStreakNum=FFD43B&sideNums=F5F5F5&currStreakLabel=FACC15&sideLabels=A3A3A3&dates=A3A3A3&border_radius=10" alt="GitHub Streak" width="100%" style="max-width: 820px;" />
 </div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/KEEP%20CODING-0D1117?style=flat-square&labelColor=161B22&color=58A6FF" />
+<img src="https://img.shields.io/badge/KEEP%20BUILDING-0D1117?style=flat-square&labelColor=161B22&color=58A6FF" />
+<img src="https://img.shields.io/badge/KEEP%20GROWING-0D1117?style=flat-square&labelColor=161B22&color=58A6FF" />
+
+</div>
+
+<br/>
 
 <img src="./assets/pixel-divider.svg" alt="Divider" width="100%" />
 
