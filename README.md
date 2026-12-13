@@ -3,10 +3,6 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD43B,100:0D0D0D&height=180&section=header&text=CHANDAN%20PARGI&fontSize=54&fontColor=0D0D0D&fontAlignY=38&desc=Fullstack%20Developer%20%E2%80%A2%20MERN%20Specialist%20%E2%80%A2%20Real-Time%20Systems%20Builder&descSize=16&descAlignY=60&descColor=0D0D0D" width="100%" alt="Header" />
-</div>
-
-<div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FFD43B&center=true&vCenter=true&width=760&height=50&lines=Turning+ideas+into+scalable+web+apps;Building+real-time+experiences+with+Socket.IO;MERN+%7C+Next.js+%7C+NestJS+%7C+PostgreSQL;Always+learning%2C+building%2C+and+shipping+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
