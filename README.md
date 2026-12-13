@@ -24,12 +24,6 @@
 
 <br/>
 
-<div align="center">
-  <img src="./assets/terminal-header.svg" alt="Terminal Header" width="100%" style="max-width: 820px;" />
-</div>
-
-<br/>
-
 <img src="./assets/pixel-divider.svg" alt="Divider" width="100%" />
 
 <h2 align="center">👨‍💻 &nbsp;About Me</h2>
@@ -86,8 +80,6 @@ const chandan = {
 
 <img src="./assets/pixel-divider.svg" alt="Divider" width="100%" />
 
-
-<img src="./assets/pixel-divider.svg" alt="Divider" width="100%" />
 
 <h2 align="center">🧭 &nbsp;Journey</h2>
 
